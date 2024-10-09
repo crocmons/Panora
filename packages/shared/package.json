@@ -11,8 +11,8 @@
     "*.md"
   ],
   "scripts": {
-    "start:dev": "tsc -w",
-    "build": "tsc",
+    "start:dev": "node init && tsc -w",
+    "build": "node init && tsc",
     "format": "prettier --write \"src/**/*.ts\"",
     "lint": "tslint -p tsconfig.json -c tslint.json",
     "test": "jest",
